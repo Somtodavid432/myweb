@@ -1,0 +1,349 @@
+body{
+    background-color: #fff8f2;
+}
+.carthead{
+    padding-top: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 100px;
+}
+.carthead h1{
+    font-family: "cormorant garamond";
+    color: #6a432a;
+    font-size: 70px;
+}
+.carthead img{
+    width: 50px;
+}
+.back{
+    position: relative;
+    top: 170px;
+    left: 220px;
+}
+.occcards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+}
+.espresso{
+    width: 450px;
+    height: 700px;
+    border-radius: 20px;
+    box-shadow: rgb(86, 81, 81) 4px 4px 15px;
+}
+.espresso:hover{
+    position: relative;
+    top: -30px;
+}
+.espressoimg{
+    width: 450px;
+    height: 450px;
+    border-radius: 20px;
+    background-image: url(/assets/images/Espresso\ Coffee\ Recipe.jpg);
+    background-size: cover;
+    background-position: center;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.espresso h3{
+    font-family: "cormorant garamond";
+    color: #6a432a;
+    font-size: 35px;
+    text-align: center;
+    }
+    .espresso p{
+        font-family: "poppins";
+        text-align: left;
+        color: #6a432a;
+        position: relative;
+        left: 15px;
+        top: -20px;
+        font-size: 20px;
+    }
+    .espresso h2{
+      font-family: "poppins";
+        text-align: center;
+        color: #6a432a;
+        position: relative;
+        
+        top: -25px;
+        font-size: 25px;  
+    }
+    .espbtn{
+        border: none;
+        color: #6a432a;
+        background-color:#fff8f2;
+        font-size: 20px;
+        font-weight: 700;
+        padding: 10px;
+        border-radius: 10px;
+        position: relative;
+        left: 160px;
+        padding-left: 25px;
+        padding-right: 25px;
+        font-family: "poppins";
+    }
+.coffeemilk{
+ width: 450px;
+    height: 700px;
+    box-shadow: rgb(86, 81, 81) 4px 4px 15px;
+    position: relative;
+    top: 150px;
+    border-radius: 20px;
+}
+.coffeemilk:hover{
+    position: relative;
+    top:120px ;
+}
+.cmimg{
+    width: 450px;
+    height: 450px;
+    border-radius: 20px;
+    background-image: url(/assets/images/Nescafe\ Gold\ Instant\ Coffee\ Recipes\ Smooth\ and\ Easy\ Drinks.jpg);
+    background-size: cover;
+    background-position: center;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.coffeemilk h3{
+    font-family: "cormorant garamond";
+    color: #6a432a;
+    font-size: 35px;
+    text-align: center;
+    }
+    .coffeemilk p{
+        font-family: "poppins";
+        text-align: left;
+        color: #6a432a;
+        position: relative;
+        left: 15px;
+        top: -25px;
+        font-size: 20px;
+    }
+    .coffeemilk h2{
+      font-family: "poppins";
+        text-align: center;
+        color: #6a432a;
+        position: relative;
+        
+        top: -25px;
+        font-size: 25px;  
+    }
+    .cmbtn{
+        border: none;
+        color:#6a432a;
+        background-color: #fff8f2;
+        font-size: 20px;
+        font-weight: 700;
+        padding: 10px;
+        border-radius: 10px;
+        position: relative;
+        left: 160px;
+        padding-left: 25px;
+        padding-right: 25px;
+        font-family: "poppins";
+    }
+ .caramel{
+ width: 450px;
+    height: 700px;
+    box-shadow: rgb(86, 81, 81) 4px 4px 15px;
+    border-radius: 20px;
+}
+.caramel:hover{
+    position: relative;
+    top: -30px;
+}
+.caramelimg{
+    width: 450px;
+    height: 450px;
+    border-radius: 20px;
+    background-image: url(/assets/images/Copycat\ Dunkin\ Cookie\ Butter\ Cold\ Brew\ Recipe.jpg);
+    background-size: cover;
+    background-position: center;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.caramel h3{
+    font-family: "cormorant garamond";
+    color: #6a432a;
+    font-size: 35px;
+    text-align: center;
+    }
+    .caramel p{
+        font-family: "poppins";
+        text-align: left;
+        color: #6a432a;
+        position: relative;
+        left: 15px;
+        top: -25px;
+        font-size: 20px;
+    }
+    .caramel h2{
+      font-family: "poppins";
+        text-align: center;
+        color: #6a432a;
+        position: relative;
+        
+        top: -25px;
+        font-size: 25px;  
+    }
+    .caramelbtn{
+        border: none;
+        color:#6a432a;
+        background-color: #fff8f2;
+        font-size: 20px;
+        font-weight: 700;
+        padding: 10px;
+        border-radius: 10px;
+        position: relative;
+        left: 160px;
+        padding-left: 25px;
+        padding-right: 25px;
+        font-family: "poppins";
+    }
+.mocha{
+ width: 450px;
+    height: 700px;
+    box-shadow: rgb(86, 81, 81) 4px 4px 15px;
+     position: relative;
+    top: 150px;
+    border-radius: 20px;
+} 
+.mocha:hover{
+    position: relative;
+    top: 120px;
+}
+.mochaimg{
+    width: 450px;
+    height: 450px;
+    border-radius: 20px;
+    background-image: url(/assets/images/Make\ Homemade\ Mocha\ Coffee\ Drinks\ and\ Save\ Money.jpg);
+    background-size: cover;
+    background-position: center;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.mocha h3{
+    font-family: "cormorant garamond";
+    color: #6a432a;
+    font-size: 35px;
+    text-align: center;
+    }
+    .mocha p{
+        font-family: "poppins";
+        text-align: left;
+        color: #6a432a;
+        position: relative;
+        left: 15px;
+        top: -20px;
+        font-size: 20px;
+    }
+    .mocha h2{
+      font-family: "poppins";
+        text-align: center;
+        color: #6a432a;
+        position: relative;
+        
+        top: -25px;
+        font-size: 25px;  
+    }
+    .mochabtn{
+        border: none;
+        color: #6a432a;
+        background-color:#fff8f2;
+        font-size: 20px;
+        font-weight: 700;
+        padding: 10px;
+        border-radius: 10px;
+        position: relative;
+        left: 160px;
+        padding-left: 25px;
+        padding-right: 25px;
+        font-family: "poppins";
+    }
+    .tab{
+        height: 400px;
+        width: 800px;
+        background-color: #fff8f2;
+        box-shadow: black 4px 4px 15px;
+        position: relative;
+        top: 300px;
+        left: 360px;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+    .tab h1{
+        font-family: "cormorant garamond";
+        color: #6a432a;
+        font-size: 45px;
+        text-align: center;
+        position: relative;
+        top: 5px;
+    }
+    .invi{
+        height: 10px;
+        width: 100%;
+        position: relative;
+        top: 500px;
+    }
+    .tabli{
+        font-family: "poppins";
+        font-size: 25px;
+        color: #6a432a;
+        position: relative;
+        top: -30px;
+        left: 10px;
+        font-weight: 700;
+    }
+    .tab h2{
+        font-family: "poppins";
+        text-align: center;
+        font-weight: 700;
+        position: relative;
+        top: -210px;
+        color: #6a432a;
+        z-index: 10;
+    }
+    .orderbtn{
+        position: relative;
+        top: 350px;
+        left: 580px;
+        border: none;
+        background-color: #6a432a;
+        color: #fff8f2;
+        font-family: "poppins";
+        font-size: 20px;
+        font-weight: 700;
+        padding: 10px;
+        padding-left: 50px;
+        padding-right: 50px;
+        border-radius: 10px;
+    }
+    .prices{
+        font-family: "poppins";
+        font-size: 25px;
+        color: #6a432a;
+        line-height: 12.5px;
+        position: relative;
+        top: -230px;
+        left: 650px;
+    }
+    .line{
+        height: 1px;
+        width: 680px;
+        background-color: #6a432a;
+        position: relative;
+        top: -20px;
+        left: 52.5px;
+    }
+    .line2{
+        height: 1px;
+        width: 160px;
+        background-color: #6a432a;
+        position: relative;
+        top: -150px;
+        left: 680px;
+    }

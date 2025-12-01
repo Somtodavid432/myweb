@@ -1,0 +1,121 @@
+body{
+    background-color: #fff8f2;
+}
+.logcard{
+    height: 500px;
+    width: 50%;
+    box-shadow: 4px 4px 15px;
+    position: relative;
+    left: 380px;
+    top: 110px;
+    border-radius: 10px;
+}
+.logcard h1{
+    font-family: "cormorant garamond";
+    color: #6a432a;
+    text-align: center;
+    font-size: 50px;
+    position: relative;
+    top: 40px;
+}
+.logcardp{
+    font-family: "poppins";
+    text-align: center;
+    color: #6a432a;
+    opacity: 0.8;
+    font-size: 20px;
+    position: relative;
+    top: -70px;
+}
+.e1{
+    height: 20px;
+    width: 400px;
+    border-radius: 5px;
+    border: 1px solid rgb(145, 141, 141);
+    position: relative;
+    left: 170px;
+    top: -65px;
+    padding: 10px;
+}
+.e1::placeholder{
+    opacity: 1;
+    color: black;
+    font-family: "poppins";
+    font-size: 15px;
+    text-align: left;
+}
+.p1{
+    height: 20px;
+    width: 400px;
+    border-radius: 5px;
+    border: 1px solid rgb(145, 141, 141);
+    position: relative;
+    left: 170px;
+    top: -50px;
+    padding: 10px;
+}
+.p1::placeholder{
+    opacity: 1;
+    color: black;
+    font-family: "poppins";
+    font-size: 15px;
+    text-align: left;
+}
+.b1{
+    font-family: "poppins";
+    color: #fff8f2;
+    font-size: 15px;
+    width: 100px;
+    padding: 5px;
+    background-color: #6a432a;
+    border: none;
+    border-radius: 5px;
+    position: relative;
+    top: -30px;
+    left: 325px;
+    font-weight: 600;
+}
+.logcard h4{
+    font-family: "poppins";
+    font-size: 20px;
+    position: relative;
+    top: -40px;
+    left: 350px;
+}
+.g1{
+    width: 400px;
+    height: 48px;
+    border: 1px solid rgb(145, 141, 141);
+    border-radius: 48px;
+    background-color: white;
+    position: relative;
+    top: -50px;
+    left: 180px;
+    display: flex;
+    gap: 50px;
+}
+.g1 p{
+    font-family: "poppins";
+    font-size: 20px;
+    color: black;
+    text-align: center;
+    position: relative;
+    top: -10px;
+}
+.g1a{
+    text-decoration: none;
+}
+.close{
+    position: relative;
+    top: -80px;
+    left: 690px;
+}
+.prob{
+    margin-top: 50px;
+    color: black;
+    font-family: "poppins";
+    font-size: 15px;
+    text-align: center;
+    position: relative;
+    top: -70px;
+}
